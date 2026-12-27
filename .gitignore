@@ -1,0 +1,6 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/TFB.Observer.Public/
+!/TFB.Observer.Public/init.lua
